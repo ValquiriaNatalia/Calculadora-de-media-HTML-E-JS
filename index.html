@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nota do semestre</title>
+</head>
+<body>
+    <form action="#">
+        <div>
+            <label for="aluno">Nome do Aluno</label>
+            <input type="text" id="campo-aluno" placeholder="Digite seu nome"  > 
+        </div>
+
+        <div>
+            <label for="campo-nota-1">1° semestre</label>
+            <input type="number" id="campo-nota-1" placeholder="Nota" max="10" min="0" > 
+        </div>
+
+        <div>
+            <label for="campo-nota-2">2° semestre</label>
+            <input type="number" id="campo-nota-2" placeholder="Nota" max="10" min="0" > 
+        </div>
+
+        <div>
+            <label for="campo-nota-3">3° semestre</label>
+            <input type="number" id="campo-nota-3" placeholder="Nota" max="10" min="0" > 
+        </div>
+
+        <div>
+            <label for="campo-nota-4">4° Semestre</label>
+            <input type="number" id="campo-nota-4" placeholder="Nota" max="10" min="0" >
+        </div>
+        
+        <div>
+            <button onclick="apertarBotao()"> Calcular Média</button>
+        </div>
+
+        <br>
+        <div>
+            <input type="text" placeholder="Seu resultado" disabled id="campo-resultado">
+            
+        </div>
+
+        <div>
+            <input type="text" placeholder="Situação" disabled id="campo-situacao">
+            
+        </div>
+
+    </form>
+
+
+    
+  <script src="logica.js"></script>  
+</body>
+</html>
